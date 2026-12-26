@@ -1,0 +1,87 @@
+Selected upstream go test -race output on Linux amd64, Go 1.27.5, GOMAXPROCS=4
+The excerpts include test names, result lines, race warnings and count assertions.
+Whitespace is normalized. Run 2 includes the first static verdict per project and revision.
+Repeated race warnings within the same test are shown once. Timing varies.
+
+Run 1 / parallel parent
+-----------------------
+WARNING: DATA RACE
+--- FAIL: Test_Execute_CollectsErrorsConcurrently (0.01s)
+execute_test.go:22: expected 1000 errors, got 735
+WARNING: DATA RACE
+--- FAIL: Test_ExecuteOpts_CollectsErrorsConcurrently (0.01s)
+execute_test.go:38: expected 1000 errors, got 771
+FAIL github.com/pushwoosh/parallel 0.037s
+
+Run 1 / parallel fix
+--------------------
+ok github.com/pushwoosh/parallel 1.029s
+
+Run 1 / exporter parent
+-----------------------
+=== RUN TestFetchersWithConcurrency
+=== RUN TestFetchersWithConcurrency/repositories
+WARNING: DATA RACE
+=== RUN TestFetchersWithConcurrency/users
+=== RUN TestFetchersWithConcurrency/organisations
+WARNING: DATA RACE
+expected: []string{"repo00", "repo01", "repo02", "repo03", "repo04", "repo05", "repo06", "repo07", "repo08", "repo09", "repo10", "repo11", "repo12", "repo13", "repo14", "repo15", "repo16", "repo17", "repo18", "repo19"}
+actual : []string{"repo00", "repo02", "repo03", "repo04", "repo05", "repo06", "repo07", "repo08", "repo09", "repo10", "repo11", "repo12", "repo13", "repo14", "repo15", "repo16", "repo17", "repo18", "repo19"}
+--- FAIL: TestFetchersWithConcurrency (0.09s)
+--- FAIL: TestFetchersWithConcurrency/repositories (0.03s)
+--- PASS: TestFetchersWithConcurrency/users (0.04s)
+--- FAIL: TestFetchersWithConcurrency/organisations (0.02s)
+FAIL github.com/githubexporter/github-exporter/exporter 0.140s
+
+Run 1 / exporter fix
+--------------------
+=== RUN TestFetchersWithConcurrency
+=== RUN TestFetchersWithConcurrency/organisations
+=== RUN TestFetchersWithConcurrency/repositories
+=== RUN TestFetchersWithConcurrency/users
+--- PASS: TestFetchersWithConcurrency (0.07s)
+--- PASS: TestFetchersWithConcurrency/organisations (0.02s)
+--- PASS: TestFetchersWithConcurrency/repositories (0.02s)
+--- PASS: TestFetchersWithConcurrency/users (0.03s)
+ok github.com/githubexporter/github-exporter/exporter 1.105s
+
+Run 2 / clean checkouts
+-----------------------
+parallel parent Execute unguarded
+=== RUN Test_Execute_CollectsErrorsConcurrently
+WARNING: DATA RACE
+execute_test.go:22: expected 1000 errors, got 698
+--- FAIL: Test_Execute_CollectsErrorsConcurrently (0.01s)
+=== RUN Test_ExecuteOpts_CollectsErrorsConcurrently
+WARNING: DATA RACE
+execute_test.go:38: expected 1000 errors, got 792
+--- FAIL: Test_ExecuteOpts_CollectsErrorsConcurrently (0.01s)
+FAIL github.com/pushwoosh/parallel 0.031s
+parallel fix Execute guarded
+=== RUN Test_Execute_CollectsErrorsConcurrently
+--- PASS: Test_Execute_CollectsErrorsConcurrently (0.01s)
+=== RUN Test_ExecuteOpts_CollectsErrorsConcurrently
+--- PASS: Test_ExecuteOpts_CollectsErrorsConcurrently (0.01s)
+ok github.com/pushwoosh/parallel 1.026s
+exporter parent getRepoMetrics unguarded
+=== RUN TestFetchersWithConcurrency
+=== RUN TestFetchersWithConcurrency/repositories
+WARNING: DATA RACE
+=== RUN TestFetchersWithConcurrency/users
+=== RUN TestFetchersWithConcurrency/organisations
+WARNING: DATA RACE
+--- FAIL: TestFetchersWithConcurrency (0.08s)
+--- FAIL: TestFetchersWithConcurrency/repositories (0.03s)
+--- PASS: TestFetchersWithConcurrency/users (0.03s)
+--- FAIL: TestFetchersWithConcurrency/organisations (0.02s)
+FAIL github.com/githubexporter/github-exporter/exporter 0.175s
+exporter fix getRepoMetrics guarded
+=== RUN TestFetchersWithConcurrency
+=== RUN TestFetchersWithConcurrency/repositories
+=== RUN TestFetchersWithConcurrency/users
+=== RUN TestFetchersWithConcurrency/organisations
+--- PASS: TestFetchersWithConcurrency (0.19s)
+--- PASS: TestFetchersWithConcurrency/repositories (0.05s)
+--- PASS: TestFetchersWithConcurrency/users (0.09s)
+--- PASS: TestFetchersWithConcurrency/organisations (0.04s)
+ok github.com/githubexporter/github-exporter/exporter 1.225s

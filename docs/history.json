@@ -1,0 +1,588 @@
+[
+  {
+    "repository": "Pushwoosh/parallel",
+    "revision": "ef556d233ed97eae1efc1c0d11dda73b8c5158c5",
+    "stage": "parent",
+    "file": "execute.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "cad83f615b17badb349113210cad52dc020b53483fa031d2766c4fade459da79",
+    "report": {
+      "site": {
+        "file": "execute.go",
+        "function": "Execute",
+        "slice": "errs",
+        "line": 25,
+        "worker": "go",
+        "element": "error"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 99,
+        "capacity_pc": 139,
+        "length_pc": 191
+      },
+      "status": "unguarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": true,
+      "conditional_size_example": {
+        "initial": {
+          "len": 3,
+          "cap": 4
+        },
+        "x": {
+          "len": 4,
+          "cap": 4
+        },
+        "y": {
+          "len": 1,
+          "cap": 1
+        },
+        "final": {
+          "len": 4,
+          "cap": 1
+        },
+        "minimum_changes": {
+          "emitted": {
+            "reachable": true,
+            "winners": "X",
+            "changes": 1
+          },
+          "restored": {
+            "reachable": true,
+            "winners": "YX",
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "repository": "Pushwoosh/parallel",
+    "revision": "ef556d233ed97eae1efc1c0d11dda73b8c5158c5",
+    "stage": "parent",
+    "file": "execute.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "cad83f615b17badb349113210cad52dc020b53483fa031d2766c4fade459da79",
+    "report": {
+      "site": {
+        "file": "execute.go",
+        "function": "ExecuteOpts",
+        "slice": "errs",
+        "line": 58,
+        "worker": "go",
+        "element": "error"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 99,
+        "capacity_pc": 139,
+        "length_pc": 191
+      },
+      "status": "unguarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": true,
+      "conditional_size_example": {
+        "initial": {
+          "len": 3,
+          "cap": 4
+        },
+        "x": {
+          "len": 4,
+          "cap": 4
+        },
+        "y": {
+          "len": 1,
+          "cap": 1
+        },
+        "final": {
+          "len": 4,
+          "cap": 1
+        },
+        "minimum_changes": {
+          "emitted": {
+            "reachable": true,
+            "winners": "X",
+            "changes": 1
+          },
+          "restored": {
+            "reachable": true,
+            "winners": "YX",
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "repository": "Pushwoosh/parallel",
+    "revision": "57a5c4b2e9f305f9e1b4ca50c8e7c80360082b18",
+    "stage": "fix",
+    "file": "execute.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "6a587c9a348094d4c5278653c972dffecf12b98126681cf3ac5b3f9181b1f14e",
+    "report": {
+      "site": {
+        "file": "execute.go",
+        "function": "Execute",
+        "slice": "errs",
+        "line": 27,
+        "worker": "go",
+        "element": "error",
+        "guard": "errsMu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 163,
+        "capacity_pc": 193,
+        "length_pc": 245
+      },
+      "status": "guarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": false
+    }
+  },
+  {
+    "repository": "Pushwoosh/parallel",
+    "revision": "57a5c4b2e9f305f9e1b4ca50c8e7c80360082b18",
+    "stage": "fix",
+    "file": "execute.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "6a587c9a348094d4c5278653c972dffecf12b98126681cf3ac5b3f9181b1f14e",
+    "report": {
+      "site": {
+        "file": "execute.go",
+        "function": "ExecuteOpts",
+        "slice": "errs",
+        "line": 63,
+        "worker": "go",
+        "element": "error",
+        "guard": "errsMu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 163,
+        "capacity_pc": 193,
+        "length_pc": 245
+      },
+      "status": "guarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": false
+    }
+  },
+  {
+    "repository": "githubexporter/github-exporter",
+    "revision": "156a1595ee07312e8f8b39a1422234d9ee2174d3",
+    "stage": "parent",
+    "file": "exporter/prometheus.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "5a81d98ecbee70236218868e57ab579d9ec2c1566677e093c4d9b0d1b8830a7b",
+    "report": {
+      "site": {
+        "file": "prometheus.go",
+        "function": "getRepoMetrics",
+        "slice": "data",
+        "line": 169,
+        "worker": "errgroup.Go",
+        "element": "pointer"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 1008,
+        "capacity_pc": 1046,
+        "length_pc": 1088
+      },
+      "status": "unguarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": true,
+      "conditional_size_example": {
+        "initial": {
+          "len": 3,
+          "cap": 4
+        },
+        "x": {
+          "len": 4,
+          "cap": 4
+        },
+        "y": {
+          "len": 1,
+          "cap": 1
+        },
+        "final": {
+          "len": 4,
+          "cap": 1
+        },
+        "minimum_changes": {
+          "emitted": {
+            "reachable": true,
+            "winners": "X",
+            "changes": 1
+          },
+          "restored": {
+            "reachable": true,
+            "winners": "YX",
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "repository": "githubexporter/github-exporter",
+    "revision": "156a1595ee07312e8f8b39a1422234d9ee2174d3",
+    "stage": "parent",
+    "file": "exporter/prometheus.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "5a81d98ecbee70236218868e57ab579d9ec2c1566677e093c4d9b0d1b8830a7b",
+    "report": {
+      "site": {
+        "file": "prometheus.go",
+        "function": "getUserMetrics",
+        "slice": "data",
+        "line": 203,
+        "worker": "errgroup.Go",
+        "element": "pointer"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 494,
+        "capacity_pc": 532,
+        "length_pc": 575
+      },
+      "status": "unguarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": true,
+      "conditional_size_example": {
+        "initial": {
+          "len": 3,
+          "cap": 4
+        },
+        "x": {
+          "len": 4,
+          "cap": 4
+        },
+        "y": {
+          "len": 1,
+          "cap": 1
+        },
+        "final": {
+          "len": 4,
+          "cap": 1
+        },
+        "minimum_changes": {
+          "emitted": {
+            "reachable": true,
+            "winners": "X",
+            "changes": 1
+          },
+          "restored": {
+            "reachable": true,
+            "winners": "YX",
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "repository": "githubexporter/github-exporter",
+    "revision": "156a1595ee07312e8f8b39a1422234d9ee2174d3",
+    "stage": "parent",
+    "file": "exporter/prometheus.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "5a81d98ecbee70236218868e57ab579d9ec2c1566677e093c4d9b0d1b8830a7b",
+    "report": {
+      "site": {
+        "file": "prometheus.go",
+        "function": "getOrgMetrics",
+        "slice": "data",
+        "line": 242,
+        "worker": "errgroup.Go",
+        "element": "pointer"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 189,
+        "capacity_pc": 221,
+        "length_pc": 260
+      },
+      "status": "unguarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": true,
+      "conditional_size_example": {
+        "initial": {
+          "len": 3,
+          "cap": 4
+        },
+        "x": {
+          "len": 4,
+          "cap": 4
+        },
+        "y": {
+          "len": 1,
+          "cap": 1
+        },
+        "final": {
+          "len": 4,
+          "cap": 1
+        },
+        "minimum_changes": {
+          "emitted": {
+            "reachable": true,
+            "winners": "X",
+            "changes": 1
+          },
+          "restored": {
+            "reachable": true,
+            "winners": "YX",
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "repository": "githubexporter/github-exporter",
+    "revision": "8356ea9dbcb79633083f1c6a810cf192c7a75bc8",
+    "stage": "fix",
+    "file": "exporter/prometheus.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "41e1319cf0c6dfbf0feb9a138207e57435ff1c7980e3ff105839d42a35862613",
+    "report": {
+      "site": {
+        "file": "prometheus.go",
+        "function": "getRepoMetrics",
+        "slice": "data",
+        "line": 174,
+        "worker": "errgroup.Go",
+        "element": "pointer",
+        "guard": "mu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 1093,
+        "capacity_pc": 1123,
+        "length_pc": 1173
+      },
+      "status": "guarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": false
+    }
+  },
+  {
+    "repository": "githubexporter/github-exporter",
+    "revision": "8356ea9dbcb79633083f1c6a810cf192c7a75bc8",
+    "stage": "fix",
+    "file": "exporter/prometheus.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "41e1319cf0c6dfbf0feb9a138207e57435ff1c7980e3ff105839d42a35862613",
+    "report": {
+      "site": {
+        "file": "prometheus.go",
+        "function": "getUserMetrics",
+        "slice": "data",
+        "line": 213,
+        "worker": "errgroup.Go",
+        "element": "pointer",
+        "guard": "mu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 570,
+        "capacity_pc": 600,
+        "length_pc": 655
+      },
+      "status": "guarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": false
+    }
+  },
+  {
+    "repository": "githubexporter/github-exporter",
+    "revision": "8356ea9dbcb79633083f1c6a810cf192c7a75bc8",
+    "stage": "fix",
+    "file": "exporter/prometheus.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "41e1319cf0c6dfbf0feb9a138207e57435ff1c7980e3ff105839d42a35862613",
+    "report": {
+      "site": {
+        "file": "prometheus.go",
+        "function": "getOrgMetrics",
+        "slice": "data",
+        "line": 257,
+        "worker": "errgroup.Go",
+        "element": "pointer",
+        "guard": "mu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 251,
+        "capacity_pc": 278,
+        "length_pc": 322
+      },
+      "status": "guarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": false
+    }
+  },
+  {
+    "repository": "oxc-project/tsgolint",
+    "revision": "6a2d58ac52808d0c9f863e8e024eae2f4b600e76",
+    "stage": "parent",
+    "file": "internal/linter/linter.go",
+    "toolchain": "go1.25.5",
+    "source_sha256": "c9de583eafaed38a236df9b6c1e2925922be576e6080d6a78d4293349c1733c1",
+    "report": {
+      "site": {
+        "file": "linter.go",
+        "function": "RunLinterOnProgram",
+        "slice": "flatQueue",
+        "line": 207,
+        "worker": "assumed callback ForEachCheckerParallel",
+        "element": "pointers[3]"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 47,
+        "capacity_pc": 94,
+        "length_pc": 146
+      },
+      "status": "unguarded",
+      "appends": 4,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4
+      ],
+      "lost_update_possible": true
+    }
+  },
+  {
+    "repository": "oxc-project/tsgolint",
+    "revision": "103630501943cc845885844b3bf09241ee73a1ea",
+    "stage": "fix",
+    "file": "internal/linter/linter.go",
+    "toolchain": "go1.25.5",
+    "source_sha256": "3415463dc557113374a07654420ad9747adf7f6c80255f7fa82f3dc61303720a",
+    "report": {
+      "site": {
+        "file": "linter.go",
+        "function": "RunLinterOnProgram",
+        "slice": "flatQueue",
+        "line": 210,
+        "worker": "assumed callback ForEachCheckerParallel",
+        "element": "pointers[3]",
+        "guard": "flatQueueMu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 133,
+        "capacity_pc": 160,
+        "length_pc": 217
+      },
+      "status": "guarded",
+      "appends": 4,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4
+      ],
+      "lost_update_possible": false
+    }
+  }
+]
