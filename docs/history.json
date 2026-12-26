@@ -515,6 +515,109 @@
     }
   },
   {
+    "repository": "bcc-code/bcc-media-platform",
+    "revision": "be7f72a845d3de3764d19ad400f71d7dea93d94d",
+    "stage": "parent",
+    "file": "backend/asset/copy-objects.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "52f5d8037c6fefcdd91ee6e3c1207ebced2f84cf4b277d71761ece6d5bc08071",
+    "report": {
+      "site": {
+        "file": "copy-objects.go",
+        "function": "copyObjects",
+        "slice": "copyErrors",
+        "line": 67,
+        "worker": "go",
+        "element": "error"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 596,
+        "capacity_pc": 653,
+        "length_pc": 712
+      },
+      "status": "unguarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": true,
+      "conditional_size_example": {
+        "initial": {
+          "len": 3,
+          "cap": 4
+        },
+        "x": {
+          "len": 4,
+          "cap": 4
+        },
+        "y": {
+          "len": 1,
+          "cap": 1
+        },
+        "final": {
+          "len": 4,
+          "cap": 1
+        },
+        "minimum_changes": {
+          "emitted": {
+            "reachable": true,
+            "winners": "X",
+            "changes": 1
+          },
+          "restored": {
+            "reachable": true,
+            "winners": "YX",
+            "changes": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "repository": "bcc-code/bcc-media-platform",
+    "revision": "5674a9874398fba1f990dd9c4679669d804a1d3b",
+    "stage": "fix",
+    "file": "backend/asset/copy-objects.go",
+    "toolchain": "go1.27.5",
+    "source_sha256": "fbac18a2ac4628b21297c4ccc7b643a2cb8a3981b0d5ef0bc29d17ed9675174e",
+    "report": {
+      "site": {
+        "file": "copy-objects.go",
+        "function": "copyObjects",
+        "slice": "copyErrors",
+        "line": 72,
+        "worker": "go",
+        "element": "error",
+        "guard": "copyErrorsMu"
+      },
+      "stores": {
+        "in_capacity": "L",
+        "growth": "CL",
+        "branch_pc": 646,
+        "capacity_pc": 695,
+        "length_pc": 748
+      },
+      "status": "guarded",
+      "appends": 5,
+      "sequential_capacities": [
+        0,
+        1,
+        2,
+        4,
+        4,
+        8
+      ],
+      "lost_update_possible": false
+    }
+  },
+  {
     "repository": "oxc-project/tsgolint",
     "revision": "6a2d58ac52808d0c9f863e8e024eae2f4b600e76",
     "stage": "parent",

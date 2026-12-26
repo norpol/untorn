@@ -1,0 +1,122 @@
+[
+  {
+    "repo": "ycombinator/usta-norcal-club-newsletter",
+    "before": "a0ce1f95732aec1fe9b78b19b526ca600e82ebd2",
+    "after": "29849822dd3cf83046262bbecc7eb5e6d1e4cc49",
+    "path": "internal/usta/organization.go",
+    "fn": "LoadTeams",
+    "slice": "Teams",
+    "reason": "expected var Teams []T or Teams := []T{} in the function body",
+    "status": "inconclusive",
+    "before_sha256": "03ecd24196903b076b5a47f380724fd2a89c407a8e649f734c512a550bfe25e2",
+    "after_sha256": "e8bac201561f29137ae8f3ea10ad85df684b5a0c18513bfdaba688b55e74adf5"
+  },
+  {
+    "repo": "Vishwas-hub/airom",
+    "before": "c528a5f2694667f1a088786871e1ebb330bf8388",
+    "after": "88756646b3a0cf07de5c19189c407b801327074f",
+    "path": "internal/source/gitsource/gitsource_test.go",
+    "fn": "walkPaths",
+    "slice": "got",
+    "reason": "no supported repeated worker enclosing got",
+    "status": "inconclusive",
+    "before_sha256": "995e348a3d133a00c80e6cf7ac14e0d9fb4f822797920f116344dbd56dc02b9a",
+    "after_sha256": "ed3ecf09434d0283fc09e18c3184bc6e375078322baa80f7332161278e314c38"
+  },
+  {
+    "repo": "fluxcd/flux-mirror",
+    "before": "32ef496d174322e32139cd9832c6d2d5849cf8e4",
+    "after": "60257b5ea896df4c5776ed6b9687abae3c8da3c7",
+    "path": "internal/sync/runner_test.go",
+    "fn": "TestRunner_EntriesAreSequential",
+    "slice": "order",
+    "reason": "no supported repeated worker enclosing order",
+    "status": "inconclusive",
+    "before_sha256": "3cebabd53844d47066d40a64093d13ff0d5dbb6ea8e7caafb978ec764248d4f0",
+    "after_sha256": "29e0f39a4fb784e01cb62888cbccfdffe57567879a2fcefa7814d5118c229a0a"
+  },
+  {
+    "repo": "seaweedfs/seaweed-up",
+    "before": "a542f456908f29cfd02799f8460c7a56efc66616",
+    "after": "bdaa0042a799995e51b04937cc316f1db1abd3fe",
+    "path": "pkg/cluster/manager/manager_deploy.go",
+    "fn": "DeployCluster",
+    "slice": "deployErrors",
+    "reason": "expected one assignment of the form deployErrors = append(deployErrors, item) and no address escape",
+    "status": "inconclusive",
+    "before_sha256": "9d7ff835a71227d4c95c1c304dc8c114b7799ccb8d23462091a2775e3049a763",
+    "after_sha256": "e70e3993ad1c5a214abf8252f56137e958b5bd387b154edb4eb4ada315c7ffb9"
+  },
+  {
+    "repo": "lightninglabs/taproot-assets",
+    "before": "d7b99fb96a465bf3b81eda74e73f218c6c2dd686",
+    "after": "94a3c1e78df6208e6a856b87e502027ccf6e9ffd",
+    "path": "universe/syncer.go",
+    "fn": "syncRoot",
+    "slice": "newLeafProofs",
+    "reason": "expected var newLeafProofs []T or newLeafProofs := []T{} in the function body",
+    "status": "inconclusive",
+    "before_sha256": "234aa60b31fa57c3e6ab55418c9a72a267a304a1be007c3f0bffbeda858fd51c",
+    "after_sha256": "9c670bb177c4d4894fc1b84b2f0b199904bee106c116ea06ef1b222ae114d9e7"
+  },
+  {
+    "repo": "getsynq/dwhsupport",
+    "before": "b8abd53f396030d463781c9708f4af14d3c658dc",
+    "after": "c6eb4bdf52bf68ab87c8e1c351151a77398f23ef",
+    "path": "scrapper/bigquery/query_sql_definitions.go",
+    "fn": "querySqlDefinitionsApi",
+    "slice": "rows",
+    "reason": "expected one assignment of the form rows = append(rows, item) and no address escape",
+    "status": "inconclusive",
+    "before_sha256": "e7b65c77344626789707b57bc3e0b1b5737d447e5d888ea99e1092b0c5f1547b",
+    "after_sha256": "14b883e5018104095fa3b783486411a8d2e6f3cc49eeece10d0055203ad24c79"
+  },
+  {
+    "repo": "mark3labs/kit",
+    "before": "a279dcc4f4ed37fc36e04109fabf2c249adbb805",
+    "after": "d44b131658a47e12b45a83083c5e8169191466c0",
+    "path": "internal/core/bash_streaming_test.go",
+    "fn": "runStreaming",
+    "slice": "chunks",
+    "reason": "expected var chunks []T or chunks := []T{} in the function body",
+    "status": "inconclusive",
+    "before_sha256": "33dd1fe9331a4b77a70ae4ef8fe994dc3881d8d1528f5a5d411e4ca8c3a2291e",
+    "after_sha256": "0057230546c10740f90b330582b87e11c855707067131565cf01024933cfb169"
+  },
+  {
+    "repo": "CptPakundo/MPRP",
+    "before": "b319704fa502cfca56ff6591222e08051d25fe70",
+    "after": "73d237d01c85bd5ce4c2a685a2a13d2228aa42d6",
+    "path": "internal/artwork/replay_test.go",
+    "fn": "TestReplayLookups",
+    "slice": "logs",
+    "reason": "expected var logs []T or logs := []T{} in the function body",
+    "status": "inconclusive",
+    "before_sha256": "a33a1c1e8d42d461ae40d5b2570b15235334a34c198b58252b60017d568d84e3",
+    "after_sha256": "e4ed889e7ca45c7295e29509a40dda8218957cd309717626b4c8fe37864b7084"
+  },
+  {
+    "repo": "eirueimi/unified-cd",
+    "before": "4a6d8f01a2c1cc3e4959200611f22c924e99679b",
+    "after": "9b3893dbf399a9593fb88555a10e6a4a1d08bcde",
+    "path": "internal/agent/agent.go",
+    "fn": "executeRun",
+    "slice": "hookStack",
+    "reason": "unsupported element type for hookStack",
+    "status": "inconclusive",
+    "before_sha256": "2d37e6c14b42d4a7cc21508d6b0c04e41d809b862c54351152343a69ba1d1efa",
+    "after_sha256": "e2a0447c8a020c64606c2b54a35c1efe5cc132283d1dc6b80dc01997ef4ffc64"
+  },
+  {
+    "repo": "mrz1836/sigil",
+    "before": "05be0acbf5b0b00c9ad26b50d15fb0cfb7253a46",
+    "after": "c0af2d16afa5c81bf2510e450f73d6883e2e0d61",
+    "path": "internal/service/balance/service.go",
+    "fn": "FetchBalances",
+    "slice": "Results",
+    "reason": "expected var Results []T or Results := []T{} in the function body",
+    "status": "inconclusive",
+    "before_sha256": "426bf67de5ba882176e72d8688f0c962f3919ddc62205d59df916021abdeba73",
+    "after_sha256": "501aa7ef5c5a1ec034b7f046d025130f6f82775e5dd8dc0d3d8d68bc541fc1d7"
+  }
+]

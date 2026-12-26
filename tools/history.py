@@ -30,6 +30,13 @@ CASES = {
         variable="data", budget=5, test="exporter/concurrency_test.go",
         pattern="^TestFetchersWithConcurrency$",
     ),
+    "bcc": dict(
+        repo="bcc-code/bcc-media-platform",
+        parent="be7f72a845d3de3764d19ad400f71d7dea93d94d",
+        fix="5674a9874398fba1f990dd9c4679669d804a1d3b",
+        source="backend/asset/copy-objects.go", target="./backend/asset", toolchain="go1.27.5",
+        functions=["copyObjects"], variable="copyErrors", budget=5,
+    ),
     "tsgolint": dict(
         repo="oxc-project/tsgolint",
         parent="6a2d58ac52808d0c9f863e8e024eae2f4b600e76",

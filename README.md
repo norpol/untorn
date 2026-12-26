@@ -8,7 +8,7 @@ The distinctive question is **how much interleaving does a skipped store save?**
 
 ## Try it locally
 
-Use an amd64 Go toolchain. The module uses only the Go standard library. The compiler checks have been exercised on Linux with Go 1.25.5 and 1.27.5.
+Use an amd64 Go toolchain. The module uses only the Go standard library. The compiler checks have been exercised on Linux with Go 1.25.5, 1.26.12 and 1.27.5.
 
 ```sh
 go build -o untorn ./cmd/untorn
@@ -68,6 +68,6 @@ go vet ./...
 python3 tools/history.py --project parallel --race > parallel.json
 ```
 
-The first three commands test Untorn locally. The last command downloads a pinned repository and uses the upstream regression test on both revisions. [See the replay guide](docs/history.md) for all three projects, including a static-only option.
+The first three commands test Untorn locally. The last command downloads a pinned repository and uses the upstream regression test on both revisions. [See the replay guide](docs/history.md) for all four projects and the [coverage report](docs/coverage.md) for additional published fixes that returned inconclusive.
 
 Licensed under [Apache 2.0](LICENSE).
